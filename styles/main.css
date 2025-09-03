@@ -242,7 +242,7 @@ margin-top: 0;
 }
 
 .section-full {
-  background-image: url(/resourses/fullimage.png);
+  background-image: url('/resourses/fullimage.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: 50%;
@@ -320,6 +320,7 @@ margin-top: 0;
 
 
 }
+
 
 
 
